@@ -21,23 +21,23 @@
 
 ## <img src="./assets/icons/rocket.svg" width="20" height="20" alt=""> Featured Projects
 
-### <img src="./assets/icons/shopping-bag.svg" width="17" height="17" alt=""> Yathrib Perfumes
+### <img src="./assets/icons/shopping-bag.svg" width="17" height="17" alt=""> Yathrib Perfumes <a href="https://ahmedsh505.github.io/work/yathrib.html"><img align="right" width="28%" alt="Read about the catalog and checkout APIs" src="./assets/projects/yathrib.webp"></a>
 
-**Freelance** · [Visit Yathrib](https://yathrib.net/en) · [Checkout API](https://ahmedsh505.github.io/work/yathrib.html)
+**Freelance** · [Store](https://yathrib.net/en) · [Checkout API](https://ahmedsh505.github.io/work/yathrib.html)
 
 - I built the catalog and checkout APIs for Yathrib’s bilingual store with **ASP.NET Core 10** and **EF Core**.
 - Each order records the bottle size and price at checkout, so a later price change won’t affect an earlier purchase.
 - If a shopper’s connection drops during checkout, a retry with the same **idempotency key** returns the original order without creating a duplicate.
 
-### <img src="./assets/icons/ticket.svg" width="17" height="17" alt=""> Entertainia
+### <img src="./assets/icons/ticket.svg" width="17" height="17" alt=""> Entertainia <a href="https://ahmedsh505.github.io/work/entertainia.html"><img align="right" width="28%" alt="Explore ticket bookings and refunds" src="./assets/projects/tickets.webp"></a>
 
-**DEPI capstone** · [Live demo](https://entertainia.runasp.net/) · [Source code](https://github.com/Ahmedsh505/Entertainia)
+**DEPI capstone** · [Demo](https://entertainia.runasp.net/) · [Code](https://github.com/Ahmedsh505/Entertainia)
 
 - As one of two backend developers, I handled **Paymob** [checkout](https://github.com/Ahmedsh505/Entertainia/blob/main/Service/Services/PaymentService.cs) and [refunds](https://github.com/Ahmedsh505/Entertainia/blob/main/Service/Services/RefundService.cs) for event bookings.
 - The payment service verifies Paymob’s signature before updating an order. For refunds, I added checks for incomplete payments and duplicate requests.
 - I set up booking confirmations through **SendGrid** and helped build the forms with **Razor** and JavaScript.
 
-### <img src="./assets/icons/car-front.svg" width="17" height="17" alt=""> Smart Parking Management System
+### <img src="./assets/icons/car-front.svg" width="17" height="17" alt=""> Smart Parking <a href="https://ahmedsh505.github.io/work/smart-parking.html"><img align="right" width="28%" alt="See how we tested driver alerts at the parking gate" src="./assets/projects/parking.webp"></a>
 
 **Graduation project** · [Gate test](https://ahmedsh505.github.io/work/smart-parking.html)
 
@@ -45,9 +45,9 @@
 - I worked with the AI team to integrate **seven ONNX models** for vehicle, license plate and face recognition.
 - In one test, we switched drivers while the car was parked. As it approached the exit, the guard received a **SignalR** alert that the driver had changed.
 
-### <img src="./assets/icons/laptop.svg" width="17" height="17" alt=""> Laptop Inventory and Orders
+### <img src="./assets/icons/laptop.svg" width="17" height="17" alt=""> Laptop Inventory <a href="https://ahmedsh505.github.io/work/retail.html"><img align="right" width="28%" alt="Read about tracking stock by serial number" src="./assets/projects/retail.webp"></a>
 
-**In development** · [Inventory design](https://ahmedsh505.github.io/work/retail.html)
+**In development** · [Data model](https://ahmedsh505.github.io/work/retail.html)
 
 - The shop sells new, used and refurbished laptops. I designed the database to record each unit’s condition and purchase cost under its serial number.
 - At checkout, the API validates the customer’s coupon. Staff review and approve the order before dispatch.
