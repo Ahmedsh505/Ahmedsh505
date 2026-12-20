@@ -1,7 +1,7 @@
 <img width="25%" alt="" align="right" src="https://c.tenor.com/_DOBjnGspYAAAAAM/code-coding.gif">
 
 <h3 align="center">
-  Welcome to Ahmed Sherif's profile!
+  Hello, I’m Ahmed Sherif.
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26" alt="">
 </h3>
 
@@ -9,58 +9,59 @@
   <a href="https://ahmedsh505.github.io/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=1550&color=D9446B&center=true&vCenter=true&width=430&height=44&lines=.NET+Backend+Developer;C%23+%C2%B7+ASP.NET+Core+%C2%B7+SQL+Server;REST+APIs+%C2%B7+Payments+%C2%B7+SignalR" alt=".NET Backend Developer | C#, ASP.NET Core and SQL Server"></a>
 </p>
 
-<img src="./assets/icons/code-xml.svg" width="15" height="15" alt=""> &nbsp; **.NET Backend Developer** in Cairo, Egypt. I build REST APIs with **C#, ASP.NET Core, EF Core and SQL Server**.
+<img src="./assets/icons/code-xml.svg" width="15" height="15" alt=""> &nbsp; I’m a **.NET backend developer**. I use **C#, ASP.NET Core and SQL Server** to build APIs for online stores and booking systems.
 
-<img src="./assets/icons/briefcase-business.svg" width="15" height="15" alt=""> &nbsp; I built **Yathrib’s checkout API** and now work on inventory software for a laptop retailer.
+<img src="./assets/icons/briefcase-business.svg" width="15" height="15" alt=""> &nbsp; My current client sells laptops online and over the counter. I’m building a system to keep track of stock and orders across both sales channels.
 
-<img src="./assets/icons/graduation-cap.svg" width="15" height="15" alt=""> &nbsp; Computer Science graduate, **Zagazig University** (2026). I completed the **Full Stack .NET Web Developer** track at DEPI.
+<img src="./assets/icons/graduation-cap.svg" width="15" height="15" alt=""> &nbsp; I graduated from **Zagazig University** in 2026 with a B.Sc. in Computer Science. I also trained through the Digital Egypt Pioneers Initiative (DEPI).
 
-<img src="./assets/icons/messages-square.svg" width="15" height="15" alt=""> &nbsp; Ask me about payment callbacks, SQL Server data modeling or real-time alerts with **SignalR**.
+<img src="./assets/icons/messages-square.svg" width="15" height="15" alt=""> &nbsp; If you’re exploring my code, [Entertainia’s refund service](https://github.com/Ahmedsh505/Entertainia/blob/main/Service/Services/RefundService.cs) is a good place to start.
 
-<img src="./assets/icons/map-pin.svg" width="15" height="15" alt=""> &nbsp; Open to **.NET backend roles** and freelance work. [View my portfolio](https://ahmedsh505.github.io/) · [Get in touch](mailto:AhmedSherifNaseem@gmail.com)
+<img src="./assets/icons/map-pin.svg" width="15" height="15" alt=""> &nbsp; I’m based in **Cairo, Egypt**, and open to .NET backend roles and freelance work. [My&nbsp;portfolio](https://ahmedsh505.github.io/)
 
 ## <img src="./assets/icons/rocket.svg" width="20" height="20" alt=""> Featured Projects
 
-### <img src="./assets/icons/shopping-bag.svg" width="17" height="17" alt=""> Yathrib — Perfume Store
+### <img src="./assets/icons/shopping-bag.svg" width="17" height="17" alt=""> Yathrib Perfumes
 
-**Freelance** · [Live store](https://yathrib.net/en) · [Case&nbsp;study](https://ahmedsh505.github.io/work/yathrib.html)
+**Freelance** · [Visit Yathrib](https://yathrib.net/en) · [Checkout API](https://ahmedsh505.github.io/work/yathrib.html)
 
-- Built the catalog and guest checkout APIs with **ASP.NET Core 10**, **EF Core** and **SQL Server**.
-- Saved the selected bottle size and price with each order so later catalog edits leave past purchases intact.
-- Used **idempotency keys** to prevent duplicate orders when a shopper retries checkout.
+- I built the catalog and checkout APIs for Yathrib’s bilingual store with **ASP.NET Core 10** and **EF Core**.
+- Each order records the bottle size and price at checkout, so a later price change won’t affect an earlier purchase.
+- If a shopper’s connection drops during checkout, a retry with the same **idempotency key** returns the original order without creating a duplicate.
 
-### <img src="./assets/icons/ticket.svg" width="17" height="17" alt=""> Entertainia — Event Ticketing
+### <img src="./assets/icons/ticket.svg" width="17" height="17" alt=""> Entertainia
 
-**DEPI capstone** · [Live demo](https://entertainia.runasp.net/) · [GitHub](https://github.com/Ahmedsh505/Entertainia)
+**DEPI capstone** · [Live demo](https://entertainia.runasp.net/) · [Source code](https://github.com/Ahmedsh505/Entertainia)
 
-- On a two-person backend team, I integrated **Paymob** [checkout](https://github.com/Ahmedsh505/Entertainia/blob/main/Service/Services/PaymentService.cs) and [refunds](https://github.com/Ahmedsh505/Entertainia/blob/main/Service/Services/RefundService.cs). I verified callback signatures before updating orders.
-- Set up **ASP.NET Core Identity** and **JWT** for customers, organizers and administrators.
-- Built booking and discount workflows and integrated **SendGrid** for confirmation emails.
-- Co-developed the booking and registration forms with **Razor**, HTML, CSS and JavaScript.
+- As one of two backend developers, I handled **Paymob** [checkout](https://github.com/Ahmedsh505/Entertainia/blob/main/Service/Services/PaymentService.cs) and [refunds](https://github.com/Ahmedsh505/Entertainia/blob/main/Service/Services/RefundService.cs) for event bookings.
+- The payment service verifies Paymob’s signature before updating an order. For refunds, I added checks for incomplete payments and duplicate requests.
+- I set up booking confirmations through **SendGrid** and helped build the forms with **Razor** and JavaScript.
 
-### <img src="./assets/icons/car-front.svg" width="17" height="17" alt=""> SPMS — Smart Parking
+### <img src="./assets/icons/car-front.svg" width="17" height="17" alt=""> Smart Parking Management System
 
-**Graduation project** · Team of five · [Case&nbsp;study](https://ahmedsh505.github.io/work/smart-parking.html)
+**Graduation project** · [Gate test](https://ahmedsh505.github.io/work/smart-parking.html)
 
-- Built the **.NET 10 backend** and versioned REST APIs for vehicle entry, exit and occupancy tracking.
-- Implemented refresh token rotation, role-based access, audit logging and **SignalR** alerts for guards.
-- Worked with the AI team to integrate **seven ONNX models**. We switched drivers during a gate test and confirmed the guard received a mismatch alert.
+- On our team of five, I built the **.NET 10** backend that tracks vehicle entry, exit and parking occupancy.
+- I worked with the AI team to integrate **seven ONNX models** for vehicle, license plate and face recognition.
+- In one test, we switched drivers while the car was parked. As it approached the exit, the guard received a **SignalR** alert that the driver had changed.
 
-### <img src="./assets/icons/laptop.svg" width="17" height="17" alt=""> Laptop Retail — Inventory
+### <img src="./assets/icons/laptop.svg" width="17" height="17" alt=""> Laptop Inventory and Orders
 
-**Freelance** · In development · [Case&nbsp;study](https://ahmedsh505.github.io/work/retail.html)
+**In development** · [Inventory design](https://ahmedsh505.github.io/work/retail.html)
 
-- Modeled product variants, serial numbers, purchase costs and stock movements for online and in-store sales.
-- Implemented coupon validation, staff approval before fulfillment and a shared interface for payment providers.
+- The shop sells new, used and refurbished laptops. I designed the database to record each unit’s condition and purchase cost under its serial number.
+- At checkout, the API validates the customer’s coupon. Staff review and approve the order before dispatch.
 
-## <img src="./assets/icons/file-badge.svg" width="20" height="20" alt=""> Certifications
+## <img src="./assets/icons/file-badge.svg" width="20" height="20" alt=""> Training and Certifications
 
 - [**Full Stack .NET Web Developer**](https://drive.google.com/file/d/1UJKKs96tgr1ZRLPjG6AUrOEey_vLC2aL/view?usp=sharing) — Digital Egypt Pioneers Initiative (DEPI), MCIT · Dec 2025
-- [**Business English**](https://drive.google.com/file/d/1F32b_dO_fSvXFpJnDwNIWQH1iZMZMAUe/view?usp=sharing) — Berlitz Egypt, DEPI · Dec 2025
+- [**Business English Track**](https://drive.google.com/file/d/1F32b_dO_fSvXFpJnDwNIWQH1iZMZMAUe/view?usp=sharing) — Berlitz Egypt, DEPI · Dec 2025
 - **Git & GitHub** — Almdrasa · Aug 2025
 - **Advanced SQL** — HackerRank · Jul 2025
 
 ## <img src="./assets/icons/handshake.svg" width="20" height="20" alt=""> Connect with Me
+
+If you’d like to discuss a project or ask about my work, I’d be glad to hear from you.
 
 <a href="https://ahmedsh505.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-243459?style=for-the-badge"></a> <a href="https://www.linkedin.com/in/a7med-sherif"><img alt="Ahmed Sherif on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a> <a href="mailto:AhmedSherifNaseem@gmail.com"><img alt="Email Ahmed Sherif" src="https://img.shields.io/badge/Email%20me-BC3446?style=for-the-badge&logo=gmail&logoColor=white"></a> <a href="https://www.instagram.com/7mada_505"><img alt="Instagram @7mada_505" src="https://img.shields.io/badge/7mada__505-AB2E6F?style=for-the-badge&logo=instagram&logoColor=white"></a>
 
@@ -78,7 +79,7 @@
 
 ![xUnit](https://img.shields.io/badge/-xUnit-05122A?style=flat) ![Swagger](https://img.shields.io/badge/-Swagger-05122A?style=flat&logo=swagger&logoColor=85EA2D) ![Paymob](https://img.shields.io/badge/-Paymob-05122A?style=flat) ![SendGrid](https://img.shields.io/badge/-SendGrid-05122A?style=flat) ![ONNX Runtime](https://img.shields.io/badge/-ONNX%20Runtime-05122A?style=flat)
 
-**Also worked with**
+**Other languages and web technologies**
 
 ![Razor](https://img.shields.io/badge/-Razor-05122A?style=flat) ![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=html5&logoColor=FF7140) ![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=css&logoColor=80B7FF) ![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript&logoColor=F7DF1E) ![C++](https://img.shields.io/badge/-C%2B%2B-05122A?style=flat&logo=cplusplus&logoColor=87C6FF)
 
