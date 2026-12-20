@@ -14,7 +14,7 @@ I’m Ahmed, a **.NET backend developer** in Cairo, Egypt. I design and build so
 
 ## <img src="./assets/icons/rocket.svg" width="20" height="20" alt=""> Featured Projects
 
-### <img src="./assets/icons/shopping-bag.svg" width="17" height="17" alt=""> Yathrib Perfumes <a href="https://ahmedsh505.github.io/work/yathrib.html"><img align="right" width="28%" alt="Read about the catalog and checkout APIs" src="./assets/projects/yathrib.webp"></a>
+### <img src="./assets/icons/shopping-bag.svg" width="17" height="17" alt=""> Yathrib Perfumes <a href="https://ahmedsh505.github.io/work/yathrib.html"><img align="right" width="28%" alt="Read about the catalog and checkout APIs" src="./assets/projects/yathrib.webp?v=8c5ae20"></a>
 
 **Freelance** · [Live&nbsp;store](https://yathrib.net/en) · [Try&nbsp;checkout](https://ahmedsh505.github.io/work/yathrib.html#demo)
 
@@ -22,7 +22,7 @@ I’m Ahmed, a **.NET backend developer** in Cairo, Egypt. I design and build so
 - Each order records the bottle size and price at checkout, so a later price change won’t affect an earlier purchase.
 - If a shopper’s connection drops during checkout, a retry with the same **idempotency key** returns the original order without creating a duplicate.
 
-### <img src="./assets/icons/ticket.svg" width="17" height="17" alt=""> Entertainia <a href="https://ahmedsh505.github.io/work/entertainia.html"><img align="right" width="28%" alt="Explore ticket bookings and refunds" src="./assets/projects/tickets.webp"></a>
+### <img src="./assets/icons/ticket.svg" width="17" height="17" alt=""> Entertainia <a href="https://ahmedsh505.github.io/work/entertainia.html"><img align="right" width="28%" alt="Explore ticket bookings and refunds" src="./assets/projects/tickets.webp?v=8c5ae20"></a>
 
 **DEPI capstone** · [Try&nbsp;a&nbsp;refund](https://ahmedsh505.github.io/work/entertainia.html#demo) · [Demo](https://entertainia.runasp.net/) · [Code](https://github.com/Ahmedsh505/Entertainia)
 
@@ -30,7 +30,7 @@ I’m Ahmed, a **.NET backend developer** in Cairo, Egypt. I design and build so
 - The payment service verifies Paymob’s signature before updating an order. For refunds, I added checks for incomplete payments and duplicate requests.
 - I set up booking confirmations through **SendGrid** and helped build the forms with **Razor** and JavaScript.
 
-### <img src="./assets/icons/car-front.svg" width="17" height="17" alt=""> Smart Parking <a href="https://ahmedsh505.github.io/work/smart-parking.html"><img align="right" width="28%" alt="See the Smart Parking gate test" src="./assets/projects/parking.webp"></a>
+### <img src="./assets/icons/car-front.svg" width="17" height="17" alt=""> Smart Parking <a href="https://ahmedsh505.github.io/work/smart-parking.html"><img align="right" width="28%" alt="See the Smart Parking gate test" src="./assets/projects/parking.webp?v=8c5ae20"></a>
 
 **Graduation project** · [Try&nbsp;the&nbsp;gate&nbsp;test](https://ahmedsh505.github.io/work/smart-parking.html#demo)
 
@@ -38,7 +38,7 @@ I’m Ahmed, a **.NET backend developer** in Cairo, Egypt. I design and build so
 - I integrated **seven ONNX models** for vehicle, license plate and face recognition.
 - In a staged gate test, a different driver took the car to the exit. The guard received a live **SignalR** alert.
 
-### <img src="./assets/icons/laptop.svg" width="17" height="17" alt=""> Laptop Inventory <a href="https://ahmedsh505.github.io/work/retail.html"><img align="right" width="28%" alt="Read about tracking stock by serial number" src="./assets/projects/retail.webp"></a>
+### <img src="./assets/icons/laptop.svg" width="17" height="17" alt=""> Laptop Inventory <a href="https://ahmedsh505.github.io/work/retail.html"><img align="right" width="28%" alt="Read about tracking stock by serial number" src="./assets/projects/retail.webp?v=8c5ae20"></a>
 
 **In development** · [Try&nbsp;order&nbsp;approval](https://ahmedsh505.github.io/work/retail.html#demo)
 
